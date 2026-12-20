@@ -445,7 +445,7 @@ html,body{overflow-x:hidden;max-width:100%}
 <div class="hero">
   <div class="hero-eyebrow">Paris · Tous arrondissements · Données officielles Ville de Paris</div>
   <div class="hero-title">Seulement <em id="score-pct">~7%</em> des espaces verts sont autorisés aux chiens<em>*</em></div>
-  <div class="hero-sub">Pour les 94% restants, bonne chance — et l'amende à la clé.</div>
+  <div class="hero-sub">Pour les <span id="rest-pct">93%</span> restants, bonne chance — et l'amende à la clé.</div>
 </div>
 
 <!-- STATS -->
@@ -958,6 +958,7 @@ function updateStats(){
   document.getElementById('stat-F').textContent=nF.toLocaleString('fr-FR');
   document.getElementById('stat-score').textContent='~'+pct+'%';
   document.getElementById('score-pct').textContent='~'+pct+'%';
+  document.getElementById('rest-pct').textContent=(100-pct)+'%';
   document.getElementById('bt-A').textContent='Dog friendly · '+nA;
   document.getElementById('bt-B').textContent='Semi · '+nB;
   document.getElementById('bt-C').textContent='Not dog friendly · '+nC;
